@@ -5,7 +5,7 @@ fun main()
     val agenda = Agenda()
     var salir = false;
     do {
-        println("////////////AGENDA////////////")
+        println("////////////AGENDA///////////")
         println("Selecciona una opción:")
         println("1. Añadir contacto")
         println("2. Mostrar contacto")

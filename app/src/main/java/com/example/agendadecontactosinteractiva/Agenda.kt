@@ -3,7 +3,7 @@ package com.example.agendadecontactosinteractiva
 class Agenda {
     private val contactos = mutableListOf<Contacto>()
     ///Declaracion de la función
-    fun agregarContacto(nombre:String,telefono:String){///<---recibe dos parametros
+    fun agregarContacto(nombre:String, telefono:String){///<---recibe dos parametros
 
         val contacto = Contacto(nombre,telefono)///<---guardamos los dos parametros en val contacto
         contactos.add(contacto)
